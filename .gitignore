@@ -1,0 +1,7 @@
+# pkgr
+lib/
+*.log
+
+# OS
+Thumbs.db
+.DS_Store

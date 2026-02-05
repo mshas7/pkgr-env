@@ -1,0 +1,18 @@
+Version: 1
+
+Packages:
+  - tidyverse
+  - data.table
+  - lubridate
+  - rmarkdown
+  - knitr
+
+Repos:
+  - CRAN: "https://packagemanager.posit.co/cran/2025-01-01"
+
+Library: lib
+
+Customizations:
+  Packages:
+    - rJava:
+        Type: source
